@@ -1,5 +1,5 @@
 # BASIC BASIC RULES
-Atleast 1 card must always be in play otherwise the cards in hand all become vulnarable 
+At least 1 card must always be in play otherwise the cards in hand all become vulnerable. 
 A limit of 4 cards can be in play at a time 
 
 # Start of Game
