@@ -11,13 +11,17 @@ Your deck and the cards within are the most critical part of the game, each deck
 The distribution and limitations of those cards shall be stated in the table below
 | Type      | Amount | Exceptions                                                                                         |
 | --------- | ------ | -------------------------------------------------------------------------------------------------- |
-| Character | 14-18  | Ratori, "Jumpbeat Duo" chart summons and the Emperess can't be played, only summoned. No Dupes     |
+| Character | 14-18  | Ratori, "Jumpbeat Duo" chart summons and the Empress can't be played, only summoned. No Dupes     |
 | Item      | 3-7    | "plus eraby plus error badge" as it was removed due to capitalism, and any fish from gone fishin'. |
 
 Your starting character card isn't counted in the deck's character count but is still subjected to the same exceptions as if it were.
 i.e. you can't have a canky bebloc card as your starting card and have one in your deck at the same time.
 
 `NOTE: DO NOT MIX YOUR SUMMONS DECK WITH YOUR PLAYING DECK` 
+
+### SUMMONS DECK
+This deck is comprised of everything your Cards can summon whether that be a fish or DPS.
+You can only use this deck to draw the cards you summoned.
 
 ## GAME START
 So it's the start of the first turn, you must draw 6 cards from your deck and put them in your hand alongside your starting character card, 
