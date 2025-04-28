@@ -1,6 +1,6 @@
 # BASIC BASIC RULES
-At least 1 card must always be in play otherwise the cards in hand all become vulnerable. 
-A limit of 4 cards can be in play at a time 
+At least 1 card must always be in play otherwise the cards in hand all become vulnerable.
+A limit of 4 cards can be in play at a time.
 
 # Start of Game
 ## DECK SETUP
@@ -28,11 +28,16 @@ So it's the start of the first turn, you must draw 6 cards from your deck and pu
 One character card is forced to be played when after **FIRST** draw.
 
 ### PREP PHASE
-Prep Phase is between turns/at the start of a turn, you can play another character card and/or use a item card from your hand. After 1st turn, you can also draw another card from your deck.
+Prep Phase is between turns/at the start of a turn, you can play another character card and/or use a item card from your hand. 
+After 1st turn, you can also draw another card from your deck.
+
 Passives that do things per turn like Coca-Cola (card)'s "Coca-Cola" (passive) activate during this phase. 
 
 ### ATTACK PHASE
 
 Your played cards attack any of the enemy's cards of your choice unless forced to target a specific card.
-The order in which cards attack is depended on the speed (and build if it comes to it.)
+The order in which cards attack is depended on the speed **THEN** build.
+> EX. If 2 cards are both 20 SPD, the lighter one goes first. **Heavy** < Medium < _Light_. 
+`IF AND ONLY IF BOTH CARDS ARE SAME SPD AND BUILD, Flip a coin to see which card goes first, will be like so unless SPD stat changes accordingly.`
 
+If a 
