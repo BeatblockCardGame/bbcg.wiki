@@ -1,11 +1,10 @@
-# BASIC BASIC RULES
+# THE BASIC RULES
 * At least 1 card must always be in play otherwise the cards in hand all become vulnerable.
 * A limit of 4 cards can be in play at a time.
-* Whoever runs out of playable cards loses.
+* Whoever runs out of playable and in play cards loses.
 * DMG if not specified will be ATK
 * The amount of DMG taken is determined by DMG - DEF/2 `[rounded up]` unless the attack ignores DEF.
 * If a card dies before it's turn to attack, the attack won't occur.
-
 
 # Start of Game
 ## DECK SETUP
@@ -36,7 +35,8 @@ One character card is forced to be played when after **FIRST** draw.
 Prep Phase is between turns/at the start of a turn, you can play another character card and/or use a item card from your hand. 
 After 1st turn, you can also draw another card from your deck.
 
-Passives that do things per turn like Coca-Cola (card)'s "Coca-Cola" (passive) activate during this phase. 
+If you ever run out of cards in hand, you must draw another one from your deck if you can.
+Passives that do things per turn like Coca-Cola (character)'s "Coca-Cola" (passive) activate during this phase. 
 
 ### ATTACK PHASE
 
