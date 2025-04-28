@@ -1,6 +1,11 @@
 # BASIC BASIC RULES
-At least 1 card must always be in play otherwise the cards in hand all become vulnerable.
-A limit of 4 cards can be in play at a time.
+* At least 1 card must always be in play otherwise the cards in hand all become vulnerable.
+* A limit of 4 cards can be in play at a time.
+* Whoever runs out of playable cards loses.
+* DMG if not specified will be ATK
+* The amount of DMG taken is determined by DMG - DEF/2 `[rounded up]` unless the attack ignores DEF.
+* If a card dies before it's turn to attack, the attack won't occur.
+
 
 # Start of Game
 ## DECK SETUP
@@ -11,7 +16,7 @@ Your deck and the cards within are the most critical part of the game, each deck
 The distribution and limitations of those cards shall be stated in the table below
 | Type      | Amount | Exceptions                                                                                         |
 | --------- | ------ | -------------------------------------------------------------------------------------------------- |
-| Character | 14-18  | Ratori, "Jumpbeat Duo" chart summons and the Empress can't be played, only summoned. No Dupes     |
+| Character | 14-18  | Ratori (boss), "Jumpbeat Duo" chart summons and the Empress can't be played, only summoned. No Dupes     |
 | Item      | 3-7    | "plus eraby plus error badge" as it was removed due to capitalism, and any fish from gone fishin'. |
 
 Your starting character card isn't counted in the deck's character count but is still subjected to the same exceptions as if it were.
@@ -40,4 +45,3 @@ The order in which cards attack is depended on the speed **THEN** build.
 > EX. If 2 cards are both 20 SPD, the lighter one goes first. **Heavy** < Medium < _Light_. 
 `IF AND ONLY IF BOTH CARDS ARE SAME SPD AND BUILD, Flip a coin to see which card goes first, will be like so unless SPD stat changes accordingly.`
 
-If a 
