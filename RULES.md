@@ -15,7 +15,7 @@ Your deck and the cards within are the most critical part of the game, each deck
 The distribution and limitations of those cards shall be stated in the table below
 | Type      | Amount | Exceptions                                                                                         |
 | --------- | ------ | -------------------------------------------------------------------------------------------------- |
-| Character | 14-18  | Bosses/Minibosses, Boss Summons, "Jumpbeat Duo" chart summons can only summoned. No Dupes     |
+| Character | 14-18  | Bosses/Minibosses, Boss Summons, and Summons such as Melon Golem. No Dupes                         |
 | Item      | 3-7    | "plus eraby plus error badge" as it was removed due to capitalism, and any fish from gone fishin'. |
 
 Your starting character card isn't counted in the deck's character count but is still subjected to the same exceptions as if it were.
@@ -32,9 +32,7 @@ So it's the start of the first turn, you must draw 6 cards from your deck and pu
 One character card is forced to be played when after **FIRST** draw.
 
 ### PREP PHASE
-Prep Phase is between turns/at the start of a turn, you can play another character card and/or use a item card from your hand. 
-After 1st turn, you can also draw another card from your deck.
-
+Prep Phase is between attack phases/at the start of a turn, you can use 2 actions in this phase. These actions include drawing a card, playing a card, or using an item.
 If you ever run out of cards in hand, you must draw another one from your deck if you can.
 Passives that do things per turn like Coca-Cola (character)'s "Coca-Cola" (passive) activate during this phase. 
 
@@ -44,4 +42,6 @@ Your played cards attack any of the enemy's cards of your choice unless forced t
 The order in which cards attack is depended on the speed **THEN** build.
 > EX. If 2 cards are both 20 SPD, the lighter one goes first. **Heavy** < Medium < _Light_. 
 `IF AND ONLY IF BOTH CARDS ARE SAME SPD AND BUILD, Flip a coin to see which card goes first, will be like so unless SPD stat changes accordingly.`
+
+Status effects like Fire take effect at the start of a card's turn.
 
